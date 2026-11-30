@@ -7,20 +7,21 @@
     <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-    
+    <input type="checkbox" id="toggle-modal" />
+    <label for="toggle-modal" class="help-button">Help</label>
         
     <h1 id="head"> Zodiac </h1>
 
     <div id="outlinebox">
-    <section id="box">
-    <section id="toprow">
+    <div id="box">
+    <div id="toprow">
     <div class ="box">
         <h3>Patient Profile</h3>
         <img id="patientimage" src = "images/profilepic.jpg" alt="unknown or blank profile picture" width="300" height="300">
         <h3 id="patientname"></h3>
     </div>
 
-    <section id="secondcolumn">
+    <div id="secondcolumn">
     <div class="box">
     <h3> Enter patient's birthday to find their zodiac profile</h3>    
 
@@ -38,10 +39,16 @@
 
     <section id="audio_button"></section>
 
-    </section>
-    </section>
+    </div>
+    </div>
     <section id="buttonplace"> </section>
-    </section>
+    </div>
+    </div>
+    <div class="modal">
+        <div class="modal-box">
+            <p>what the hell do you need help for its simple asf af.</p>
+            <label for="toggle-modal" class="close-button">Close</label>
+        </div>
     </div>
 
  <script src="main.js"></script>
