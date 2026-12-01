@@ -10,4 +10,4 @@ You can access the website through this URL: https://uxid233-sak437.vercel.app/
 Allowed during development between check-ins; declare any AI tools you used in your README.md per the course AI Policy. NOT allowed during the check-in itself - you explain your own work in your own words.
 
 Other references: https://www.youtube.com/watch?v=ub5ngVE4yq0
-*used for modal box
+*used for modal
